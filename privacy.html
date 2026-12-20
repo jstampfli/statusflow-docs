@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — StatusFlow for Jira Cloud</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html"><img class="brand-mark" src="logo.png" alt="StatusFlow logo" /> StatusFlow</a>
+      <nav>
+        <a href="index.html">Overview</a>
+        <a href="docs.html">Docs</a>
+        <a href="security.html">Security</a>
+        <a class="active" href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: December 20, 2026 · Data Controller / Vendor: SMHGL</p>
+
+    <p>This Privacy Policy explains how <strong>SMHGL</strong> handles information in connection with <strong>StatusFlow: Time in Status &amp; Cycle Time</strong> for Atlassian Jira Cloud (the "App").</p>
+
+    <h2>1. Zero External Data Collection</h2>
+    <p>StatusFlow is built on Atlassian Forge under the <strong>Runs on Atlassian</strong> architecture. We do <strong>not</strong> operate external servers, databases, analytics trackers, cookies, or telemetry endpoints. All App execution and storage occur exclusively within Atlassian Cloud.</p>
+
+    <h2>2. Data Processed Inside Your Atlassian Tenant</h2>
+    <ul>
+      <li><strong>Jira Issue &amp; Workflow Data:</strong> When requested by a signed-in Jira user (<code>.asUser()</code>), StatusFlow reads project lists, issue metadata (keys, summaries, statuses, priorities, assignees), and status changelog timestamps transiently inside Atlassian Forge solely to calculate Time in Status, Cycle Time, Lead Time, and SLA metrics for the current view or CSV export.</li>
+      <li><strong>Workspace Configuration:</strong> SLA thresholds and business-hours calendar settings are stored inside tenant-isolated Atlassian Forge Key-Value Store (<code>@forge/kvs</code>).</li>
+      <li><strong>Personal Data:</strong> StatusFlow does not collect names, email addresses, IP addresses, or usage profiles on any SMHGL server. Atlassian handles billing, licensing, and installation metadata under Atlassian's Privacy Policy.</li>
+    </ul>
+
+    <h2>3. Subprocessors &amp; Data Sharing</h2>
+    <p>SMHGL does not sell, rent, or share customer data with third parties. The sole infrastructure provider hosting and processing App data is <strong>Atlassian Pty Ltd</strong> (via Atlassian Forge).</p>
+
+    <h2>4. Data Residency, Security &amp; Retention</h2>
+    <p>Data residency and encryption (TLS 1.2+ in transit, AES-256 at rest) are managed by Atlassian Forge according to your Jira Cloud site settings. Workspace settings persist inside your Atlassian tenant until modified or until the App is uninstalled, after which Atlassian manages Forge storage lifecycle deletion.</p>
+
+    <h2>5. GDPR, CCPA &amp; Contact</h2>
+    <p>Because SMHGL stores no customer data outside your Jira Cloud tenant, you retain full control to access, export, modify, or remove StatusFlow data inside Jira at any time. For privacy inquiries, contact <a href="mailto:jordanstampfli@gmail.com">jordanstampfli@gmail.com</a>.</p>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 SMHGL · StatusFlow for Jira Cloud</span>
+      <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="security.html">Security</a> · <a href="support.html">Support</a></span>
+    </div>
+  </footer>
+</body>
+</html>

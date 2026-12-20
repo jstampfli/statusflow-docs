@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Security — StatusFlow for Jira Cloud</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html"><img class="brand-mark" src="logo.png" alt="StatusFlow logo" /> StatusFlow</a>
+      <nav>
+        <a href="index.html">Overview</a>
+        <a href="docs.html">Docs</a>
+        <a class="active" href="security.html">Security</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Security Statement</h1>
+    <p class="meta">Effective date: December 20, 2026 · Vendor: SMHGL · Platform: Atlassian Forge</p>
+
+    <div class="callout callout-green">
+      <strong>Runs on Atlassian Eligible:</strong> StatusFlow operates with <strong>zero external egress</strong>. All compute, storage, and Jira API calls remain strictly inside Atlassian Cloud infrastructure.
+    </div>
+
+    <h2>1. Architecture &amp; Permissions</h2>
+    <table>
+      <thead>
+        <tr><th>Control</th><th>StatusFlow Implementation</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Hosting Runtime</td><td>Atlassian Forge (<code>nodejs24.x</code>, <code>arm64</code>)</td></tr>
+        <tr><td>External Egress (<code>permissions.external</code>)</td><td><strong>None</strong> — enforced automatically by CI manifest check</td></tr>
+        <tr><td>Jira API Identity</td><td>Strictly <code>.asUser()</code> — never escalates privileges with <code>.asApp()</code></td></tr>
+        <tr><td>Declared Scopes</td><td><code>read:jira-work</code>, <code>storage:app</code> (minimum privilege, read-only Jira access)</td></tr>
+        <tr><td>Content Security Policy (CSP)</td><td>Strict default Forge CSP (<code>style-src 'self'</code>, <code>script-src 'self'</code>, zero <code>unsafe-inline</code> or <code>unsafe-eval</code>)</td></tr>
+        <tr><td>Data Storage</td><td>Tenant-isolated Forge Key-Value Store (<code>@forge/kvs</code>) — SLA &amp; calendar settings only</td></tr>
+        <tr><td>Production Backend Logging</td><td>Zero <code>console.*</code> statements in resolver source code</td></tr>
+      </tbody>
+    </table>
+
+    <h2>2. Input Validation &amp; Injection Defenses</h2>
+    <ul>
+      <li><strong>Schema Validation:</strong> All Forge resolver inputs and stored workspace settings are validated with <code>Zod</code> before processing or persistence.</li>
+      <li><strong>XSS Prevention:</strong> React auto-escaping with strict default CSP (zero inline styles, zero dynamic script execution, zero <code>dangerouslySetInnerHTML</code>).</li>
+      <li><strong>CSV Injection Prevention:</strong> Exported CSV files follow RFC 4180 and neutralize spreadsheet formulas beginning with <code>=</code>, <code>+</code>, <code>-</code>, <code>@</code>, <code>\t</code>, or <code>\r</code>.</li>
+    </ul>
+
+    <h2>3. Encryption, Residency &amp; Testing</h2>
+    <p>All data in transit uses Atlassian-managed TLS 1.2+ and data at rest uses AES-256 aligned with your Jira Cloud data residency region. Every release passes TypeScript strict typechecks, ESLint, unit &amp; property-based tests (<code>fast-check</code>), strict-CSP real-browser Playwright E2E tests, and live Jira Cloud verification.</p>
+
+    <h2>4. Reporting a Security Issue</h2>
+    <p>Report any security concern directly to <a href="mailto:jordanstampfli@gmail.com">jordanstampfli@gmail.com</a>. We acknowledge reports within 2 business days.</p>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 SMHGL · StatusFlow for Jira Cloud</span>
+      <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="security.html">Security</a> · <a href="support.html">Support</a></span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StatusFlow — Time in Status &amp; Cycle Time for Jira Cloud</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html"><img class="brand-mark" src="logo.png" alt="StatusFlow logo" /> StatusFlow</a>
+      <nav>
+        <a class="active" href="index.html">Overview</a>
+        <a href="docs.html">Docs</a>
+        <a href="security.html">Security</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <span class="pill">100% Runs on Atlassian · Zero External Egress</span>
+      <h1>Time in Status, Cycle Time &amp; SLA Analytics for Jira Cloud</h1>
+      <p class="lead">Measure workflow bottlenecks, lead time, reopen counts, and priority SLAs with IANA Business Hours, DST, holidays, Dashboard Widgets, and formula-safe CSV export — without ever sending Jira data to an external server.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="docs.html">Read Documentation</a>
+        <a class="btn" href="security.html">Zero-Egress Security</a>
+        <a class="btn" href="support.html">Support &amp; SLA</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <h2>Built for Engineering, Product &amp; Operations Teams</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Status Matrix Heatmap</h3>
+        <p>Inspect exact duration per status, Cycle Time, Lead Time, Wait Time, and Reopen counts across any Jira project or custom JQL query.</p>
+      </div>
+      <div class="card">
+        <h3>Business Hours, DST &amp; Holidays</h3>
+        <p>Toggle between IANA timezone business calendars (workdays, hours, DST shifts, and holidays) and Calendar 24×7 with one click.</p>
+      </div>
+      <div class="card">
+        <h3>Priority SLA Thresholds</h3>
+        <p>Configure warning and breach hours per priority, track SLA compliance %, and persist rules inside tenant-isolated Forge storage.</p>
+      </div>
+      <div class="card">
+        <h3>Bottleneck Charts &amp; Assignees</h3>
+        <p>Visualize Avg, Median, P85, or Total time per status (excluding Done from bottleneck ranking) plus per-assignee issues touched, total time held, and share.</p>
+      </div>
+      <div class="card">
+        <h3>Native Issue Panel &amp; Widget</h3>
+        <p>View proportional status bars and full transition timelines right on an issue, and embed live StatusFlow widgets on New Jira Dashboards.</p>
+      </div>
+      <div class="card">
+        <h3>Formula-Safe CSV Export</h3>
+        <p>Download RFC 4180 CSV reports with automatic spreadsheet formula-injection neutralization so exports open safely in Excel and Sheets.</p>
+      </div>
+    </div>
+
+    <h2>Simple, Transparent Pricing (Paid via Atlassian)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Jira User Tier</th>
+          <th>Monthly Price (per user)</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>0–10 users</td><td><strong>Free ($0.00)</strong></td><td>Full feature access for small teams</td></tr>
+        <tr><td>11–100 users</td><td>$0.89 / user / month</td><td>Billed directly via Atlassian</td></tr>
+        <tr><td>101–250 users</td><td>$0.59 / user / month</td><td>Volume discount applied automatically</td></tr>
+        <tr><td>251–1,000 users</td><td>$0.26 / user / month</td><td>Enterprise volume pricing</td></tr>
+        <tr><td>1,001–2,500+ users</td><td>$0.13 down to $0.03</td><td>Progressive tier discounts up to 250k users</td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout callout-green">
+      <strong>Zero external infrastructure:</strong> StatusFlow is built exclusively on Atlassian Forge (<code>nodejs24.x</code>, <code>arm64</code>), calls Jira strictly as the signed-in user (<code>.asUser()</code>), and stores configuration solely inside tenant-isolated Forge Key-Value Store (<code>@forge/kvs</code>).
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 SMHGL · StatusFlow for Jira Cloud</span>
+      <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="security.html">Security</a> · <a href="support.html">Support</a></span>
+    </div>
+  </footer>
+</body>
+</html>

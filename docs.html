@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Documentation — StatusFlow for Jira Cloud</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html"><img class="brand-mark" src="logo.png" alt="StatusFlow logo" /> StatusFlow</a>
+      <nav>
+        <a href="index.html">Overview</a>
+        <a class="active" href="docs.html">Docs</a>
+        <a href="security.html">Security</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Documentation</h1>
+    <p class="meta">User Guide · StatusFlow for Atlassian Jira Cloud · Vendor: SMHGL</p>
+
+    <h2>1. Where to Find StatusFlow in Jira</h2>
+    <ul>
+      <li><strong>Project Page:</strong> Open any Jira project and select <strong>StatusFlow Analytics</strong> in the project navigation sidebar.</li>
+      <li><strong>Global Page:</strong> Open <strong>Apps → StatusFlow</strong> to analyze issues across all accessible projects or run custom JQL queries.</li>
+      <li><strong>Issue Panel:</strong> Open any Jira issue and click <strong>Time in Status</strong> to see a proportional status bar, SLA badge, reopen count, and full transition timeline.</li>
+      <li><strong>New Dashboards Widget:</strong> Edit a Jira New Dashboard, click <strong>Add widget</strong>, and select <strong>StatusFlow Time in Status</strong>.</li>
+    </ul>
+
+    <h2>2. Status Matrix, Filters &amp; JQL</h2>
+    <p>Filter issues by project, optional custom JQL (for example, <code>priority = High</code> or <code>issuetype = Bug</code>), issue type chips, or instant keyword search. The Status Matrix highlights cells where issues spent the most time and flags reopened issues with a badge.</p>
+
+    <h2>3. Business Hours vs. Calendar 24×7</h2>
+    <p>Switch instantly between <strong>Business Hours</strong> and <strong>Calendar 24×7</strong> in the toolbar. Under the <strong>SLA &amp; Calendar</strong> tab, configure your IANA timezone (DST-aware), workdays, start/end hours, and holiday dates (<code>YYYY-MM-DD</code>).</p>
+    <div class="callout">
+      <strong>Tip:</strong> Issues created and moved entirely on weekends or holidays will display <strong>0m</strong> under Business Hours. Toggle to <strong>Calendar 24×7</strong> to include off-hours elapsed time.
+    </div>
+
+    <h2>4. Priority SLA Rules &amp; Persistence</h2>
+    <p>Define warning and breach thresholds (in hours) per Jira priority under <strong>SLA &amp; Calendar</strong> and click <strong>Save Settings</strong>. Settings persist inside tenant-isolated Atlassian Forge Key-Value Store (<code>@forge/kvs</code>) and apply consistently across the Project Page, Global Page, Issue Panel, and Dashboard Widget.</p>
+
+    <h2>5. Bottleneck Chart &amp; Assignee Breakdown</h2>
+    <ul>
+      <li><strong>Bottleneck Chart:</strong> Displays Average, Median (P50), P85, or Total time per status. Completed (<code>Done</code>) statuses are intentionally excluded from the top-bottleneck highlight so active bottlenecks stand out immediately.</li>
+      <li><strong>Assignee Breakdown:</strong> Summarizes issues touched, total time held, average time per issue, and share per assignee.</li>
+    </ul>
+
+    <h2>6. Dashboard Widget Configuration</h2>
+    <p>On a New Jira Dashboard, click <strong>Edit → Edit widget</strong> on StatusFlow to choose Project, optional custom JQL, Aggregation (<code>Average</code>, <code>Median</code>, <code>P85</code>, or <code>Total</code>), and Time Mode (<code>Business Hours</code> or <code>Calendar 24×7</code>). Click Jira's bottom <strong>Save</strong> button to persist your widget layout and settings.</p>
+
+    <h2>7. Formula-Safe CSV Export</h2>
+    <p>Click <strong>Export CSV</strong> from the Project Page or Global Page to download an RFC 4180 CSV file of your current filtered dataset. Summaries or fields starting with <code>=</code>, <code>+</code>, <code>-</code>, <code>@</code>, tab, or carriage return are automatically escaped with a leading apostrophe to prevent spreadsheet formula injection.</p>
+
+    <h2>8. Frequently Asked Questions</h2>
+    <h3>Does StatusFlow send Jira issue data to external servers?</h3>
+    <p>No. StatusFlow has zero external network permissions and qualifies for the <strong>Runs on Atlassian</strong> program.</p>
+    <h3>Why does StatusFlow show 0 issues on a brand-new project?</h3>
+    <p>Empty projects cleanly display <code>0 issues analyzed</code>. Create issues or switch to another project / clear your JQL filter to populate metrics.</p>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 SMHGL · StatusFlow for Jira Cloud</span>
+      <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="security.html">Security</a> · <a href="support.html">Support</a></span>
+    </div>
+  </footer>
+</body>
+</html>
