@@ -4,6 +4,11 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>StatusFlow — Time in Status &amp; Cycle Time for Jira Cloud</title>
+  <meta name="description" content="Zero-egress Atlassian Forge app for Jira Cloud. Time in Status, Cycle Time, IANA business hours, priority SLAs, New Jira Dashboards widgets, and formula-safe CSV exports." />
+  <link rel="canonical" href="https://jstampfli.github.io/statusflow-docs/" />
+  <meta property="og:title" content="StatusFlow — Time in Status &amp; Cycle Time for Jira Cloud" />
+  <meta property="og:url" content="https://jstampfli.github.io/statusflow-docs/" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"StatusFlow: Time in Status & Cycle Time","applicationCategory":"BusinessApplication","operatingSystem":"Jira Cloud","url":"https://marketplace.atlassian.com/apps/3277036663","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Free up to 10 users; $0.89/user/mo for 11-100 users"},"publisher":{"@type":"Organization","name":"SMHGL"}}</script>
   <link rel="icon" type="image/png" href="logo.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -13,6 +18,7 @@
       <a class="brand" href="index.html"><img class="brand-mark" src="logo.png" alt="StatusFlow logo" /> StatusFlow</a>
       <nav>
         <a class="active" href="index.html">Overview</a>
+        <a href="compare.html">Compare</a>
         <a href="docs.html">Docs</a>
         <a href="security.html">Security</a>
         <a href="privacy.html">Privacy</a>
@@ -85,6 +91,12 @@
     <div class="callout callout-green">
       <strong>Zero external infrastructure:</strong> StatusFlow is built exclusively on Atlassian Forge (<code>nodejs24.x</code>, <code>arm64</code>), calls Jira strictly as the signed-in user (<code>.asUser()</code>), and stores configuration solely inside tenant-isolated Forge Key-Value Store (<code>@forge/kvs</code>).
     </div>
+    <h2>More SMHGL Zero-Egress Apps</h2>
+    <p class="meta">
+      <a href="https://jstampfli.github.io/riskgrid-docs/"><strong>RiskGrid</strong> (Jira Risk Register &amp; 5×5 Matrix)</a> ·
+      <a href="https://jstampfli.github.io/markflow-docs/"><strong>MarkFlow</strong> (Confluence Markdown &amp; Mermaid)</a> ·
+      <a href="https://jstampfli.github.io/approveflow-docs/"><strong>ApproveFlow</strong> (Confluence Approvals &amp; ISO Audit)</a>
+    </p>
   </main>
 
   <footer>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>StatusFlow vs. Legacy Jira Time in Status &amp; SLA Apps | SMHGL</title>
+  <meta name="description" content="Compare StatusFlow (zero-egress Forge, $0.89/user/mo) against legacy Jira Cloud Time in Status and SLA apps on business calendars, widgets, security, and pricing." />
+  <link rel="canonical" href="https://jstampfli.github.io/statusflow-docs/compare.html" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html"><img class="brand-mark" src="logo.png" alt="StatusFlow logo" /> StatusFlow</a>
+      <nav>
+        <a href="index.html">Overview</a>
+        <a class="active" href="compare.html">Compare</a>
+        <a href="docs.html">Docs</a>
+        <a href="security.html">Security</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <span class="pill">Side-by-Side Comparison · Zero Egress</span>
+      <h1>StatusFlow vs. Legacy Jira Time in Status &amp; SLA Apps</h1>
+      <p class="lead">Accurate cycle time, lead time, reopen counts, priority SLAs, and New Jira Dashboards widgets — running 100% inside Atlassian Forge with zero external data egress.</p>
+    </div>
+  </section>
+  <main class="container">
+    <h2>Feature, Security &amp; Pricing Comparison</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Capability</th>
+          <th>StatusFlow (SMHGL)</th>
+          <th>Typical Legacy Apps*</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Hosting &amp; Data Residency</strong></td><td><strong>100% Runs on Atlassian Forge (0 egress)</strong></td><td>Often external SaaS backend / Connect</td></tr>
+        <tr><td><strong>IANA Business Hours, DST &amp; Holidays</strong></td><td>Built-in toggle vs. Calendar 24×7</td><td>Often separate paid add-on or UTC-only</td></tr>
+        <tr><td><strong>New Jira Dashboards Widget</strong></td><td>Native <code>dashboards:widget</code> included</td><td>Frequently legacy gadgets (deprecated 2027)</td></tr>
+        <tr><td><strong>Priority SLA Thresholds</strong></td><td>Warning &amp; breach hours in Forge KVS</td><td>Often requires separate SLA app license</td></tr>
+        <tr><td><strong>Reopen &amp; Bottleneck Analytics</strong></td><td>Avg, Median, P85, Total + Assignee breakdown</td><td>Varies; Done statuses often skew averages</td></tr>
+        <tr><td><strong>CSV Formula-Injection Protection</strong></td><td>RFC 4180 + automatic <code>= + - @</code> escaping</td><td>Rarely escaped by default</td></tr>
+        <tr><td><strong>11–100 User Pricing</strong></td><td><strong>Free ≤10 · $0.89 / user / mo</strong></td><td>Typically $1.25–$2.00 / user / mo</td></tr>
+      </tbody>
+    </table>
+    <p class="meta">*Summarizes public Atlassian Marketplace capabilities and common limitations across Jira Time in Status / SLA listings; verify individual vendor pages for current details.</p>
+    <div class="callout callout-green">
+      <strong>Marketplace listing:</strong> <a href="https://marketplace.atlassian.com/apps/3277036663">StatusFlow on Atlassian Marketplace</a> (App ID <code>3277036663</code> — Free up to 10 users, 30-day free trial).
+    </div>
+  </main>
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 SMHGL · StatusFlow for Jira Cloud</span>
+      <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="security.html">Security</a> · <a href="support.html">Support</a></span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jstampfli.github.io/statusflow-docs/sitemap.xml
